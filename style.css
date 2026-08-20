@@ -9,7 +9,7 @@
 body {
     font-family: Arial, sans-serif;
 
-    background-color: #b39699;
+    background-color: #f094f0;
 
     display: flex;
     justify-content: center;
@@ -22,7 +22,7 @@ body {
 /* Login */
 
 .login-container {
-    background-color: rgb(155, 126, 126);
+    background-color: rgb(255, 255, 255);
 
     width: 350px;
 
