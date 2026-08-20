@@ -1,5 +1,5 @@
 
-// Pegando o formulário
+// Pegando o formulario
 const formulario = document.getElementById("loginForm");
 
 // Pegando os campos
@@ -10,10 +10,10 @@ const senha = document.getElementById("senha");
 const mensagem = document.getElementById("mensagem");
 
 
-// Quando o usuário clicar em "Entrar"
+// Quando o usuario clicar em "Entrar"
 formulario.addEventListener("submit", function(event) {
 
-    // Impede a página de atualizar
+    // Impede a pagina de atualizar
     event.preventDefault();
 
     // Pegando os valores digitados
